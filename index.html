@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Dearest Mayowa</title>
+    <style>
+        /* Deep romantic background */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: radial-gradient(circle, #800000 0%, #330000 100%);
+            font-family: 'Georgia', serif;
+            overflow: hidden;
+        }
+
+        /* The Card Design */
+        .card {
+            width: 320px;
+            padding: 50px 30px;
+            background: linear-gradient(145deg, #a51d2d, #7b0d1a);
+            border: 2px solid #d4af37; /* Gold border */
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            position: relative;
+            color: #fdf5e6;
+        }
+
+        /* Floating Heart Illustration */
+        .heart-icon {
+            font-size: 50px;
+            color: #d4af37;
+            text-shadow: 0 0 10px #ffcc33;
+            animation: pulse 1.5s infinite;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Times New Roman', serif;
+            font-size: 2rem;
+            color: #d4af37;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .message {
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 30px;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            padding: 15px 0;
+        }
+
+        .signature {
+            font-size: 1.3rem;
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        /* Animations */
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Glitter Effect */
+        .card::before {
+            content: "✨";
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="heart-icon">❤️</div>
+        <h1>Happy Valentine’s Day</h1>
+        <h2>To My Dearest Mayowa</h2>
+        
+        <div class="message">
+            Every day with you is a dream come true. 
+            You fill my life with such joy, laughter, 
+            and endless love. Thank you for being 
+            my everything.
+        </div>
+
+        <div class="signature">
+            Yours Forever,<br>
+            [Mayowa]
+        </div>
+    </div>
+
+</body>
+</html>
